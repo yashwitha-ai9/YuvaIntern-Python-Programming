@@ -1,4 +1,3 @@
-
 # YuvaIntern – Python Programming Winter Internship
 
 **Student:** Salla Yashwitha  
@@ -102,13 +101,60 @@ Developed an interactive number guessing game that:
 
 ---
 
-## Technologies Used
+# Week 3 – Functions and Dictionaries
+
+This week focuses on organising Python programs using reusable functions and dictionaries to manage and analyse data.
+
+## Task 1: Understanding Functions and Dictionaries
+
+Practised basic Python functions and dictionaries through examples:
+- Created a function to add two numbers.
+- Used parameters and return values.
+- Created a dictionary to store contact names and phone numbers.
+- Accessed dictionary values using keys.
+
+**File:** `week3/functions_dictionary_examples.py`
+
+## Task 2: Menu-Driven Phone Book
+
+Developed a simple phone book application using a Python dictionary and user-defined functions.
+
+Features:
+- Add a new contact.
+- Search for an existing contact.
+- Update a contact's phone number.
+- Delete a contact.
+- Display a repeating menu using a `while` loop.
+- Exit the application when selected by the user.
+
+**File:** `week3/phone_book.py`
+
+## Task 3: Sentence Analyzer
+
+Developed a sentence analysis program using a function and dictionary.
+
+Features:
+- Accepts a sentence from the user.
+- Counts the total number of words.
+- Identifies the longest word.
+- Calculates the frequency of each word using a dictionary.
+- Uses lowercase conversion to count words consistently.
+
+**File:** `week3/sentence_analyzer.py`
+
+## Week 3 – Google Colab Notebook
+
+[View Week 3 – Functions and Dictionaries Notebook](https://colab.research.google.com/drive/1fL8TnjDT2rv7Um-QpQbVpYAghbWrrtW_?usp=sharing)
+
+---
+
+# Technologies Used
 
 - Python
 - Google Colab
 - GitHub
 
-## How to Run the Programs
+# How to Run the Programs
 
 Make sure Python is installed on your system.
 
@@ -116,9 +162,6 @@ Make sure Python is installed on your system.
 
 ```bash
 python calculator.py
-```
-
-```bash
 python student_marks.py
 ```
 
@@ -126,23 +169,29 @@ python student_marks.py
 
 ```bash
 python week2/multiplication_table.py
-```
-
-```bash
 python week2/student_performance.py
-```
-
-```bash
 python week2/number_guessing_game.py
 ```
 
-No external Python libraries are required for Week 1. Week 2 uses Python's built-in `random` module.
+### Week 3
 
-## Learning Outcomes
+```bash
+python week3/functions_dictionary_examples.py
+python week3/phone_book.py
+python week3/sentence_analyzer.py
+```
 
-Through these assignments, I gained practical experience with Python variables, data types, user input, arithmetic operators, conditional statements, loops, lists, functions, basic input validation and the random module.
+No external Python libraries are required for these programs. Week 2 uses Python's built-in `random` module.
 
-These exercises helped strengthen my problem-solving skills and understanding of how Python concepts can be applied to develop simple interactive programs.
+---
+
+# Learning Outcomes
+
+Through these assignments, I gained practical experience with Python variables, data types, user input, arithmetic operators, conditional statements, loops, lists, functions, dictionaries, basic input validation, string manipulation and the random module.
+
+I also practised building interactive programs, organising code into reusable functions, managing data using key-value pairs and analysing text using Python dictionaries.
+
+These exercises strengthened my programming fundamentals and problem-solving skills through practical implementation.
 
 ---
 
